@@ -1,0 +1,44 @@
+{
+  "name": "Small City Network",
+  "depot": "Warehouse",
+  "notes": "10 locations, 16 roads, 7 deliveries with morning time windows.",
+  "nodes": [
+    {"name": "Warehouse", "x": 0, "y": 0},
+    {"name": "A", "x": 2, "y": 3},
+    {"name": "B", "x": 5, "y": 1},
+    {"name": "C", "x": 3, "y": 7},
+    {"name": "D", "x": 8, "y": 4},
+    {"name": "E", "x": 10, "y": 8},
+    {"name": "F", "x": 6, "y": 10},
+    {"name": "G", "x": 12, "y": 2},
+    {"name": "H", "x": 14, "y": 6},
+    {"name": "I", "x": 17, "y": 9}
+  ],
+  "edges": [
+    ["Warehouse", "A", 4],
+    ["Warehouse", "B", 6],
+    ["A", "B", 4],
+    ["A", "C", 5],
+    ["B", "D", 4],
+    ["B", "G", 8],
+    ["C", "D", 5],
+    ["C", "F", 4],
+    ["D", "E", 5],
+    ["D", "G", 6],
+    ["E", "F", 5],
+    ["E", "H", 4],
+    ["F", "H", 7],
+    ["G", "H", 6],
+    ["G", "I", 8],
+    ["H", "I", 5]
+  ],
+  "deliveries": [
+    {"name": "A", "ready": 480, "due": 600, "service": 5},
+    {"name": "D", "ready": 540, "due": 720, "service": 5},
+    {"name": "F", "ready": 600, "due": 780, "service": 10},
+    {"name": "G", "ready": 540, "due": 660, "service": 5},
+    {"name": "H", "ready": 660, "due": 840, "service": 5},
+    {"name": "E", "ready": 720, "due": 900, "service": 5},
+    {"name": "I", "ready": 540, "due": 720, "service": 5}
+  ]
+}
