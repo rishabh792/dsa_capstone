@@ -1,0 +1,2 @@
+# Only third-party dependency; graph/heap/algorithms use the standard library.
+matplotlib>=3.5
